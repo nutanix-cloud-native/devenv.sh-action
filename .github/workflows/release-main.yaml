@@ -21,7 +21,7 @@ jobs:
           changelog-notes-type: github
 
       - if: ${{ steps.release-please.outputs.release_created }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: tag major version
         if: ${{ steps.release-please.outputs.release_created }}
